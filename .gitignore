@@ -1,0 +1,40 @@
+# Qt build directories
+build/
+*.pro.user
+
+# CMake build directories
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.ninja
+.ninja_*
+
+# Qt Creator
+*.pro.user.*
+
+# Compiled object files
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.a
+*.lib
+
+# Generated UI headers
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
